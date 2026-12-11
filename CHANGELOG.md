@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.9.0](https://github.com/grafana/mcp-grafana/compare/v2.8.0...v2.9.0) (2026-12-11)
+
+
+### Features
+
+* **apps:** keep the time range, chart and data of a chart when the host reloads it ([#1854](https://github.com/grafana/mcp-grafana/issues/1854)) ([6d20e43](https://github.com/grafana/mcp-grafana/commit/6d20e4369289fcb7008eb6cab5c6f4e0bbc74d14))
+
+
+### Bug Fixes
+
+* **auth:** keep OAuth clients signed in with --require-user-credentials by answering an expired forwarded token with HTTP 401 ([#1797](https://github.com/grafana/mcp-grafana/issues/1797)) ([d86e778](https://github.com/grafana/mcp-grafana/commit/d86e778b91040cd361ca3bb1ff45e1f6e4a7ee4b))
+
 ## [2.8.0](https://github.com/grafana/mcp-grafana/compare/v2.7.0...v2.8.0) (2026-12-11)
 
 
